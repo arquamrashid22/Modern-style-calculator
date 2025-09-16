@@ -1,0 +1,89 @@
+/* ================================
+   Beginner Calculator CSS (updated)
+   ================================ */
+
+/* Center calculator */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f2f2f2;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* Calculator container */
+.calculator {
+  width: 260px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Display screen */
+#display {
+  width: 100%;
+  height: 50px;
+  font-size: 20px;
+  text-align: right;
+  margin-bottom: 15px;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+}
+
+/* Button grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* Base button style */
+button {
+  height: 50px;
+  font-size: 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Hover effect for all buttons */
+button:hover {
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transform: translateY(-2px);
+}
+
+/* Number buttons (0–9, .) */
+button.number {
+  background: #e8f5e9; /* light green */
+}
+button.number:hover {
+  background: #c8e6c9;
+}
+
+/* Operator buttons (+, -, ×, ÷, %) */
+button.operator {
+  background: #e3f2fd; /* light blue */
+}
+button.operator:hover {
+  background: #bbdefb;
+}
+
+/* Special buttons (C, ⌫, =) */
+button.special {
+  background: #fce4ec; /* light pink */
+  font-weight: bold;
+}
+button.special:hover {
+  background: #f8bbd0;
+}
+
+/* Zero button spans 2 columns */
+.zero {
+  grid-column: span 2;
+}
